@@ -1,5 +1,5 @@
 {
-    "name": "swiftdto/php-dto",
+    "name": "lucifer07/php-dto",
     "description": "Swift and efficient PHP Data Transfer Object package with constructor-promoted properties, auto-mapping, and built-in serialization",
     "type": "library",
     "license": "MIT",

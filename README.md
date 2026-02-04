@@ -16,7 +16,7 @@ Lightweight and efficient PHP Data Transfer Object package with constructor-prom
 ## Installation
 
 ```bash
-composer require swiftdto/php-dto
+composer require lucifer07/php-dto
 ```
 
 ## Requirements
